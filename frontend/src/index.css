@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-sand-fade text-gray-900 font-sans antialiased;
+  }
+}
+
+@theme {
+  --color-primary: #10B981;
+  --color-secondary: #059669;
+  --color-accent: #D1FAE5;
+  --color-error: #EF4444;
+  --color-background-light: #FFFFFF;
+  --color-surface-light: #F9FAFB;
+  --color-text-primary-light: #111827;
+  --color-text-secondary-light: #6B7280;
+  --color-border-light: #D1D5DB;
+  --color-background-dark: #0F172A;
+  --color-surface-dark: #1E293B;
+  --color-text-primary-dark: #F1F5F9;
+  --color-text-secondary-dark: #94A3B8;
+  --color-border-dark: #334155;
+  --color-primary-green: #10B981;
+  --color-light-green: #D1FAE5;
+  --color-dark-green: #059669;
+  --color-white: #FFFFFF;
+  --background-image-sand-fade: linear-gradient(135deg, #CBBD93 0%, #E0D6B8 100%);
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-sm border border-white/20 shadow-md rounded-lg;
+  }
+  
+  .green-button {
+    @apply bg-primary hover:bg-secondary text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200 shadow-sm;
+  }
+  
+  .green-link {
+    @apply text-primary hover:text-secondary transition-colors duration-200;
+  }
+}
